@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ChatMe logo">
+  <rect width="64" height="64" rx="16" fill="#00a884"/>
+  <path d="M32 13C21.5 13 13 20.6 13 30c0 4.9 2.3 9.3 6 12.3L17 51l8.6-4.6c2 .5 4.2.8 6.4.8 10.5 0 19-7.6 19-17S42.500 13 32 13z" fill="#fff"/>
+  <circle cx="23.500" cy="30" r="2.800" fill="#00a884"/>
+  <circle cx="32" cy="30" r="2.800" fill="#00a884"/>
+  <circle cx="40.500" cy="30" r="2.800" fill="#00a884"/>
+</svg>

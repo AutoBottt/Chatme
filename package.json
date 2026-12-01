@@ -1,0 +1,12 @@
+{
+  "name": "chatme",
+  "version": "1.0.0",
+  "description": "ChatMe - a simple messaging app UI built with plain HTML, CSS and JavaScript.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "deploy": "npx vercel --prod"
+  },
+  "keywords": ["chat", "messaging", "vanilla-js", "vercel"],
+  "license": "MIT"
+}
